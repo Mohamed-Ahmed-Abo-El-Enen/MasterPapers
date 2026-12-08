@@ -1,0 +1,7 @@
+,both,image_left,image_right,none,patient_left,patient_right
+both,155,0,0,0,0,0
+image_left,0,149,0,0,0,0
+image_right,0,0,193,0,0,0
+none,0,0,0,492,0,0
+patient_left,0,0,0,0,94,0
+patient_right,0,0,0,0,0,57

@@ -1,0 +1,37 @@
+{
+ "temps": [
+  1.0504522323608398,
+  1.069383978843689,
+  1.2332241535186768
+ ],
+ "epoch_done": 3,
+ "epochs_target": 3,
+ "best_epoch": 2,
+ "best_ce": 0.5991026390707523,
+ "finished": true,
+ "history": [
+  {
+   "epoch": 1,
+   "train_ce": 0.47392723985568797,
+   "val_bal_ce": 0.6142048771207931,
+   "val_acc": 0.913859649122807,
+   "best": true
+  },
+  {
+   "epoch": 2,
+   "train_ce": 0.44511396057142283,
+   "val_bal_ce": 0.5991026390707523,
+   "val_acc": 0.9184210526315789,
+   "best": true
+  },
+  {
+   "epoch": 3,
+   "train_ce": 0.4343686318528915,
+   "val_bal_ce": 0.6143374960494863,
+   "val_acc": 0.9182456140350878,
+   "best": false
+  }
+ ],
+ "config_sig": "46562a0e99e9",
+ "wandb_run_id": "b0b721c7"
+}

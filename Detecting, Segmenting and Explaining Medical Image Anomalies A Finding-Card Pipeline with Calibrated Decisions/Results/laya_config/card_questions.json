@@ -1,0 +1,96 @@
+{
+  "questions": {
+    "is_anomaly": {
+      "type": "noul",
+      "instructions": "This finding card describes an abnormal image: the anomaly evidence indicates disease or a pathological change compared with normal images of the same modality.",
+      "labels": {
+        "true": "A",
+        "false": "B"
+      }
+    },
+    "severity": {
+      "type": "score",
+      "instructions": "How strongly does the anomaly deviate from normal images of this modality?",
+      "criteria": [
+        "normal-range",
+        "mild",
+        "moderate",
+        "marked"
+      ]
+    },
+    "side": {
+      "type": "choice",
+      "instructions": "Which side of the image is the anomaly on?",
+      "criteria": {
+        "none": "no anomalous region",
+        "patient_right": "mainly the patient's right side (chest X-ray)",
+        "patient_left": "mainly the patient's left side (chest X-ray)",
+        "image_left": "mainly the left of the image (brain MRI, fundus, dermoscopy, histopathology)",
+        "image_right": "mainly the right of the image (brain MRI, fundus, dermoscopy, histopathology)",
+        "both": "both sides"
+      }
+    },
+    "zone": {
+      "type": "choice",
+      "instructions": "In which vertical part of the image is the anomaly?",
+      "criteria": {
+        "none": "no anomalous region",
+        "upper": "upper part of the image",
+        "middle": "middle part of the image",
+        "lower": "lower part of the image"
+      }
+    },
+    "review": {
+      "type": "noul",
+      "instructions": "A clinician should review this image instead of auto-processing it.",
+      "labels": {
+        "true": "A",
+        "false": "B"
+      }
+    }
+  },
+  "side_options": {
+    "none": "no anomalous region",
+    "patient_right": "mainly the patient's right side (chest X-ray)",
+    "patient_left": "mainly the patient's left side (chest X-ray)",
+    "image_left": "mainly the left of the image (brain MRI, fundus, dermoscopy, histopathology)",
+    "image_right": "mainly the right of the image (brain MRI, fundus, dermoscopy, histopathology)",
+    "both": "both sides"
+  },
+  "zone_options": {
+    "none": "no anomalous region",
+    "upper": "upper part of the image",
+    "middle": "middle part of the image",
+    "lower": "lower part of the image"
+  },
+  "severity_levels": [
+    "normal-range",
+    "mild",
+    "moderate",
+    "marked"
+  ],
+  "noul_labels_AB": true,
+  "base_checkpoint": "typed-decisions",
+  "max_len": 512,
+  "state_room_tokens": 400,
+  "state_key": "finding_card",
+  "datasets": [
+    "braintumor",
+    "brats2021",
+    "camelyon16",
+    "isic2018_task3",
+    "lag",
+    "rsna",
+    "vincxr"
+  ],
+  "modalities": [
+    "brain MRI",
+    "chest X-ray",
+    "dermoscopy image",
+    "histopathology patch",
+    "retinal fundus photograph"
+  ],
+  "n_train": 5320,
+  "n_val": 1140,
+  "n_test": 1140
+}

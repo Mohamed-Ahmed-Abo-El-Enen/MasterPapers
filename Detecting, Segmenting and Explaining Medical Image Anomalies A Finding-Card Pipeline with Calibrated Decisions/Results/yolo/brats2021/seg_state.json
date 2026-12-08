@@ -1,0 +1,16 @@
+{
+  "thr": 0.12278309464454651,
+  "decision": 0.12278309464454651,
+  "use_head": false,
+  "auc_raw": 0.9912086222460297,
+  "auc_deployed": 0.9912086222460297,
+  "imgsz": 416,
+  "profile": "accurate",
+  "pred_floor": 0.001,
+  "weights": [
+    "fold0_best.pt",
+    "fold1_best.pt",
+    "fold2_best.pt",
+    "fold3_best.pt"
+  ]
+}

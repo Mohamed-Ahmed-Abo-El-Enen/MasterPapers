@@ -1,0 +1,15 @@
+{
+  "macro_auroc": {
+    "patchcore": 0.7666767672120395,
+    "laya": 0.8093228281235948,
+    "system": 0.8337316763310701
+  },
+  "yolo_oof_auroc": {
+    "brats2021": 0.9912086222460297
+  },
+  "targets": {
+    "yolo": 0.99,
+    "laya": 0.92
+  },
+  "run_tag": "baseline_v5"
+}

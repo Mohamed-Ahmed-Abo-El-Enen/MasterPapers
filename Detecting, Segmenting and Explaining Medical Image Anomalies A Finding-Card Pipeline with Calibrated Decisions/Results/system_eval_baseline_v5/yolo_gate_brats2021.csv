@@ -1,0 +1,6 @@
+metric,YOLO-seg out-of-fold (supervised),PatchCore map (anomaly-only)
+image AUROC (card images),0.9916660159709301,0.8077927321412587
+detection rate on abnormal,0.961369622475856,0.5074626865671642
+false-alarm rate on normal,0.03036876355748373,0.11713665943600868
+mean Dice (abnormal with mask),0.8539412379521772,0.40393866466828976
+pointing hit (abnormal with mask),0.9244951712028094,0.6136962247585601

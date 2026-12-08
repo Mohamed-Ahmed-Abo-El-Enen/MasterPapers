@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-06T19:53:16",
+  "python": "3.13.16",
+  "run_tag": "baseline_v5",
+  "device": "cuda:0",
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "torch": "2.11.0+cu130",
+  "timm": "1.0.30",
+  "ultralytics": "8.4.228",
+  "laya": "0.5.12",
+  "transformers": "5.20.2",
+  "datasets": "3.6.0",
+  "sklearn": "1.6.1",
+  "wandb": "0.28.1"
+}
